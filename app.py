@@ -6,4 +6,4 @@ a = st.number_input("数字を入力", value=1, key="a")
 b = st.number_input("数字を入力", value=1, key="b")
 
 if st.button("かけざん"):
-    st.write(a * b)
+    st.subheader(a * b)
